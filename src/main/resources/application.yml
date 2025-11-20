@@ -1,0 +1,26 @@
+server:
+  port: 1200 # Tu puerto personalizado
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecohabit_dev
+    username: postgres
+    password: alansamuel34
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  
+  thymeleaf:
+    cache: false # Bueno para desarrollo
+    prefix: classpath:/templates/
+    suffix: .html
+logging:
+ level:
+  org.springframework.security: DEBUG
+  org.springframework.web: DEBUG
